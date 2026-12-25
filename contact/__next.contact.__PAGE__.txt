@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/2_g5-jhto9jgr.js"
+4:I[36538,["$3"],"default"]
+5:I[42360,["$3"],"default"]
+a:"/_next/static/chunks/14-9y-ombt_h1.js"
+b:"/_next/static/chunks/3zzb6janp0lpi.js"
+c:I[50768,["$a","$b"],"CopyAddress"]
+d:I[50768,["$a","$b"],"DraftLinks"]
+e:I[90134,["$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[90134,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[90134,["$3"],"$14"]
+16:I[47046,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"on-ground","children":["$","div",null,{"className":"mx-auto w-full max-w-page px-gutter rails py-band lg:grid lg:grid-cols-12 lg:items-baseline lg:gap-x-6","children":[["$","h1",null,{"className":"text-ink text-h1 lg:col-span-5","children":["Contact Hermes Labs",null]}],["$","div",null,{"className":"mt-7 lg:col-span-7 lg:mt-0","children":[["$","$Lc",null,{"email":"hello@trucker.fyi"}],["$","div",null,{"className":"mt-7 border-t border-hair pt-7","children":[["$","$Ld",null,{"email":"hello@trucker.fyi"}],["$","p",null,{"className":"mt-3 max-w-measure text-caption text-soft","children":"Select a topic to open a pre-filled draft in your email client."}]]}],["$","p",null,{"className":"mt-6 max-w-measure text-pretty","children":"For a Trucker.FYI demo, share what you haul, fleet size, and your dispatch and ELD setup. For consulting, tell us which systems you use and what you want to connect or automate."}],null]}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/3zzb6janp0lpi.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+1:[["children",{"s":"contact","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0e1411"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact | Hermes Labs"}],["$","meta","1",{"name":"description","content":"Ask for a Trucker.FYI demo or tell Hermes Labs about a project: hello@trucker.fyi."}],["$","meta","2",{"name":"application-name","content":"Hermes Labs"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://trucker.fyi/contact"}],["$","meta","5",{"property":"og:title","content":"Contact | Hermes Labs"}],["$","meta","6",{"property":"og:description","content":"Ask for a Trucker.FYI demo or tell Hermes Labs about a project: hello@trucker.fyi."}],["$","meta","7",{"property":"og:url","content":"https://trucker.fyi/contact"}],["$","meta","8",{"property":"og:site_name","content":"Hermes Labs"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:image","content":"https://trucker.fyi/opengraph-image.png"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:image:alt","content":"Hermes Labs. Trucker.FYI builds securement plans and trip briefs for flatbed fleets."}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Contact | Hermes Labs"}],["$","meta","17",{"name":"twitter:description","content":"Ask for a Trucker.FYI demo or tell Hermes Labs about a project: hello@trucker.fyi."}],["$","meta","18",{"name":"twitter:image","content":"https://trucker.fyi/opengraph-image.png"}],["$","meta","19",{"name":"twitter:image:alt","content":"Hermes Labs. Trucker.FYI builds securement plans and trip briefs for flatbed fleets."}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/icon.svg?icon.20k_63dw164-9.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"quvF_qOetHZa85EMAR06Q"}
+10:null
+18:true
+8:300
+8:C
+6:"$undefined"
+17:"$undefined"
+11:"$undefined"
